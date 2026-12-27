@@ -1,0 +1,5 @@
+returncode=0
+stdout=WARNING: input has no records - nothing to clean. No output written.
+
+stderr=
+files_written=[]
