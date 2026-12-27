@@ -1,0 +1,10 @@
+{
+  "raw_rows": 525,
+  "duplicates_removed": 25,
+  "excluded_invalid_date": 10,
+  "excluded_missing_price": 8,
+  "excluded_total": 17,
+  "clean_rows": 483,
+  "date_min": "2026-01-01",
+  "date_max": "2026-05-30"
+}
